@@ -1,0 +1,78 @@
+/* ============================================
+   Task List Container
+   ============================================ */
+.task-list-container {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.5s ease-out 0.2s backwards;
+}
+
+.task-list-container h2 {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* ============================================
+   Task List
+   ============================================ */
+.task-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ============================================
+   Animations
+   ============================================ */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ============================================
+   Responsive Design
+   ============================================ */
+@media (max-width: 768px) {
+  .task-list-container {
+    padding: 20px;
+  }
+
+  .task-list-container h2 {
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .task-list-container {
+    padding: 15px;
+  }
+
+  .task-list-container h2 {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+  }
+
+  .task-list {
+    gap: 10px;
+  }
+}
